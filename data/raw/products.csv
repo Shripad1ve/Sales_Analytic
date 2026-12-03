@@ -1,0 +1,49 @@
+product_id,category,unit_price,unit_cost
+1,Electronics,577.09,399.63
+2,Electronics,621.19,447.95
+3,Electronics,286.36,215.89
+4,Electronics,435.71,283.14
+5,Electronics,301.08,218.66
+6,Electronics,258.95,173.53
+7,Electronics,295.92,204.7
+8,Electronics,405.74,285.26
+9,Electronics,351.85,223.24
+10,Electronics,485.75,331.44
+11,Electronics,500.53,322.95
+12,Electronics,245.51,163.21
+13,Furniture,264.14,160.3
+14,Furniture,352.58,213.26
+15,Furniture,282.61,178.5
+16,Furniture,155.46,96.68
+17,Furniture,236.21,144.14
+18,Furniture,175.07,114.68
+19,Furniture,385.6,216.23
+20,Furniture,300.34,196.04
+21,Furniture,221.2,145.03
+22,Furniture,308.09,207.41
+23,Furniture,395.25,222.62
+24,Furniture,261.23,163.48
+25,Office Supplies,29.87,14.45
+26,Office Supplies,63.51,28.68
+27,Office Supplies,42.1,22.49
+28,Office Supplies,36.96,18.41
+29,Office Supplies,63.12,31.4
+30,Office Supplies,29.24,13.31
+31,Office Supplies,61.82,29.46
+32,Office Supplies,44.16,20.27
+33,Office Supplies,40.95,22.24
+34,Office Supplies,44.1,24.13
+35,Office Supplies,34.35,17.19
+36,Office Supplies,58.38,28.89
+37,Software,105.54,33.91
+38,Software,118.79,35.86
+39,Software,189.18,53.2
+40,Software,108.17,29.41
+41,Software,119.02,33.56
+42,Software,153.6,43.14
+43,Software,152.98,43.72
+44,Software,114.63,33.35
+45,Software,158.01,47.09
+46,Software,115.36,37.05
+47,Software,140.63,39.77
+48,Software,180.01,52.3

@@ -1,0 +1,13 @@
+region,segment,revenue,customers
+South,Consumer,873248.0,133
+North,Consumer,834505.0,118
+West,Consumer,695236.0,108
+East,Consumer,565237.0,86
+South,Corporate,366941.0,54
+West,Small Business,350567.0,47
+North,Small Business,348195.0,50
+South,Small Business,292356.0,37
+West,Corporate,286170.0,46
+East,Corporate,275478.0,38
+East,Small Business,275284.0,39
+North,Corporate,268561.0,43

@@ -1,0 +1,4 @@
+discount_band,orders,avg_order_value,margin_pct
+0%,2439,1087.0,41.2
+1-10%,2159,976.0,36.5
+>10%,780,863.0,29.9
